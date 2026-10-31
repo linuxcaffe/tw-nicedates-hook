@@ -56,16 +56,16 @@ nice.reports-cache-ttl=24
 # nice.format.week     Format for dates 2-7 days away
 # nice.format.month    Format for dates later this year
 # nice.format.year     Format for dates in other years
-# nice.format.time     Format for time portion (when not concealed)
+# nice.format.time     Format for time portion (when not concealed); empty: 3pm, 3:30pm
 #====================================================================
 
 nice.format.present=Yesterday,Today,Tomorrow
 nice.format.week=A
-nice.format.month=bm
+nice.format.month=bd
 # ''y: double-apostrophe escape = literal apostrophe + 2-digit year → '26
 # (single 'y would produce literal "y" per standard TW escape rules)
 nice.format.year=''y
-nice.format.time=h:N
+nice.format.time=
 
 #====================================================================
 # TIME CONCEALMENT
