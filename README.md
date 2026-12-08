@@ -1,5 +1,11 @@
 # nicedates
 
+> **Retired (2026-12).** This wrapper never got report formatting right (piping `task`'s laid-out
+> output through a rewriter breaks column widths). Nice dates now live in
+> [vit](https://github.com/linuxcaffe/vit): put `nicedates=on` in your taskrc, and see `vitrc(5)` for the
+> optional `nice.*` settings. This repo is kept for history only; it's no longer in the
+> awesome-taskwarrior registry.
+
 A Taskwarrior wrapper that transforms date displays into human-friendly relative formats while preserving colors and formatting.
 
 ## What It Does
